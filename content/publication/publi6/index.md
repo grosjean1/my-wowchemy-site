@@ -17,17 +17,17 @@ authors:
 - Carsten Linti
 - Günter Schmidt
 
-date: "2024-03-09T00:00:00Z"
+date: "2026-03-09T00:00:00Z"
 doi: ""
 
 # Schedule page publish date (NOT publication's date).
-#publishDate: 2024-08-21T12:46:12+01:00
+#publishDate: 2026-03-21T12:46:12+01:00
 
 # Publication type.
 # Legend: 0 = Uncategorized; 1 = Conference paper; 2 = Journal article;
 # 3 = Preprint / Working Paper; 4 = Report; 5 = Book; 6 = Book section;
 # 7 = Thesis; 8 = Patent
-publication_types: ["3"]
+publication_types: ["2"]
 
 # Publication name and optional abbreviated publication name.
 # publication: *An in-silico approach to meniscus tissue regeneration: Modeling, numerical simulation, and experimental analysis*
@@ -43,7 +43,7 @@ categories: []
 featured: false
 
 
-url_pdf: 'https://arxiv.org/abs/2403.05909'
+url_pdf: 'https://www.sciencedirect.com/science/article/pii/S0307904X25006092'
 #url_code:
 #url_dataset:
 #url_project:

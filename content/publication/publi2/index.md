@@ -6,17 +6,17 @@ authors:
 - admin
 - Yvon Maday
 
-date: "2022-02-01T00:00:00Z"
+date: "2026-08-30T00:00:00Z"
 doi: ""
 
 # Schedule page publish date (NOT publication's date).
-#publishDate: 2022-02-01T12:46:12+01:00
+#publishDate: 2026-08-30T12:46:12+01:00
 
 # Publication type.
 # Legend: 0 = Uncategorized; 1 = Conference paper; 2 = Journal article;
 # 3 = Preprint / Working Paper; 4 = Report; 5 = Book; 6 = Book section;
 # 7 = Thesis; 8 = Patent
-publication_types: ["3"]
+publication_types: ["2"]
 
 # Publication name and optional abbreviated publication name.
 # publication: *A doubly reduced approximation for the solution to PDEs based on a domain truncation and a reduced basis method: Application to Navier-Stokes equations*
@@ -32,7 +32,7 @@ categories: []
 featured: false
 
 
-url_pdf: 'https://hal.archives-ouvertes.fr/hal-03588508/'
+url_pdf: 'https://www.sciencedirect.com/science/article/pii/S0045793026002410'
 #url_code:
 #url_dataset:
 #url_project:
