@@ -14,8 +14,8 @@ role: Assistant Professor
 
 # Organizations/Affiliations to show in About widget
 organizations:
-- name: UMA at ENSTA-PARIS
-  url: "https://www.ensta-paris.fr"
+- name: IDEFIX, UMA at ENSTA
+  url: "https://www.ensta.fr"
 
 # Short bio (displayed in user profile at end of posts)
 bio: My research interests include numerics, P.D.E analysis, Reduced basis methods, inverse problems.
@@ -58,9 +58,12 @@ social:
 - icon: github
   icon_pack: fab
   link: https://github.com/grosjean1
-- icon: coding
-  icon_pack: fab
+- icon: code
+  icon_pack: fas
   link: https://reducedbasis.github.io
+- icon: hal
+  icon_pack: ai
+  link: https://hal.science/search/index?q=authIdHal_s:grosjeanelise
 
 # Link to a PDF of your resume/CV.
 # To use: copy your resume to `static/media/resume.pdf`, enable `ai` icons in `params.toml`, 
